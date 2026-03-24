@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comunicação Interna Estratégica</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #3b82f6;
+    --dark: #0f172a;
+    --gray: #64748b;
+    --light: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    z-index: 1000;
+    border-bottom: 1px solid #eee;
+}
+
+nav h1 {
+    font-size: 18px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--gray);
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero h2 {
+    font-size: 48px;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 600px;
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 1100px;
+    margin: 100px auto;
+    padding: 0 20px;
+    opacity: 0;
+    transform: translateY(60px);
+    transition: 0.8s;
+}
+
+.section.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: var(--gray);
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+footer {
+    padding: 40px;
+    text-align: center;
+    color: var(--gray);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h1>Comunicação Interna</h1>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#importancia">Importância</a></li>
+<li><a href="#tipos">Tipos</a></li>
+<li><a href="#ferramentas">Ferramentas</a></li>
+<li><a href="#barreiras">Barreiras</a></li>
+<li><a href="#praticas">Práticas</a></li>
+</ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h2>Comunicação Interna Estratégica para Empresas Modernas</h2>
+<p>
+A comunicação interna é um dos pilares fundamentais para o sucesso organizacional. Empresas que dominam esse processo conseguem aumentar produtividade, reduzir falhas e fortalecer a cultura corporativa.
+</p>
+</section>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+<h3>O que é Comunicação Interna</h3>
+<p>
+Comunicação interna é o conjunto de processos, estratégias e ferramentas utilizadas para transmitir informações dentro de uma empresa. Ela garante que todos os colaboradores estejam alinhados com os objetivos, valores e metas da organização.
+</p>
+<p>
+Uma comunicação eficiente promove integração entre equipes, melhora o fluxo de trabalho e reduz ruídos que podem comprometer os resultados.
+</p>
+</section>
+
+<!-- IMPORTÂNCIA -->
+<section class="section" id="importancia">
+<h3>Importância Estratégica</h3>
+
+<div class="grid">
+<div class="card">
+<p>Melhora o alinhamento entre colaboradores e liderança, garantindo que todos trabalhem na mesma direção.</p>
+</div>
+<div class="card">
+<p>Reduz erros operacionais ao garantir clareza na transmissão das informações.</p>
+</div>
+<div class="card">
+<p>Aumenta o engajamento dos funcionários, criando um ambiente mais motivador.</p>
+</div>
+<div class="card">
+<p>Fortalece a cultura organizacional e os valores da empresa.</p>
+</div>
+</div>
+
+</section>
+
+<!-- TIPOS -->
+<section class="section" id="tipos">
+<h3>Tipos de Comunicação</h3>
+
+<div class="grid">
+<div class="card">
+<p><strong>Comunicação Vertical:</strong> ocorre entre diferentes níveis hierárquicos, podendo ser descendente (líder → equipe) ou ascendente (equipe → líder).</p>
+</div>
+<div class="card">
+<p><strong>Comunicação Horizontal:</strong> acontece entre colaboradores do mesmo nível, facilitando o trabalho em equipe.</p>
+</div>
+<div class="card">
+<p><strong>Comunicação Formal:</strong> utiliza canais oficiais, como e-mails, relatórios e reuniões.</p>
+</div>
+<div class="card">
+<p><strong>Comunicação Informal:</strong> ocorre espontaneamente e ajuda na construção de relacionamentos.</p>
+</div>
+</div>
+
+</section>
+
+<!-- FERRAMENTAS -->
+<section class="section" id="ferramentas">
+<h3>Ferramentas de Comunicação</h3>
+
+<div class="grid">
+<div class="card"><p>E-mail corporativo para comunicação formal</p></div>
+<div class="card"><p>Intranet para centralização de informações</p></div>
+<div class="card"><p>Plataformas como Teams e Slack</p></div>
+<div class="card"><p>Reuniões presenciais e online</p></div>
+<div class="card"><p>Murais digitais e comunicados internos</p></div>
+<div class="card"><p>Aplicativos corporativos</p></div>
+</div>
+
+</section>
+
+<!-- BARREIRAS -->
+<section class="section" id="barreiras">
+<h3>Barreiras da Comunicação</h3>
+
+<div class="grid">
+<div class="card"><p>Falta de clareza nas mensagens</p></div>
+<div class="card"><p>Excesso de informações</p></div>
+<div class="card"><p>Ruídos e interpretações erradas</p></div>
+<div class="card"><p>Diferenças culturais</p></div>
+<div class="card"><p>Falta de feedback</p></div>
+<div class="card"><p>Problemas tecnológicos</p></div>
+</div>
+
+</section>
+
+<!-- PRÁTICAS -->
+<section class="section" id="praticas">
+<h3>Boas Práticas</h3>
+
+<div class="grid">
+<div class="card"><p>Utilizar linguagem clara e objetiva</p></div>
+<div class="card"><p>Incentivar feedback constante</p></div>
+<div class="card"><p>Promover transparência organizacional</p></div>
+<div class="card"><p>Escolher os canais corretos</p></div>
+<div class="card"><p>Investir em tecnologia</p></div>
+<div class="card"><p>Treinar colaboradores</p></div>
+</div>
+
+</section>
+
+<!-- CULTURA -->
+<section class="section">
+<h3>Cultura Organizacional</h3>
+<p>
+A comunicação interna está diretamente ligada à cultura da empresa. Uma organização transparente, aberta ao diálogo e com canais bem definidos tende a ter colaboradores mais engajados e produtivos.
+</p>
+</section>
+
+<!-- RESULTADOS -->
+<section class="section">
+<h3>Impacto nos Resultados</h3>
+<p>
+Empresas com comunicação interna eficiente conseguem tomar decisões mais rápidas, reduzir conflitos, aumentar a produtividade e melhorar significativamente o desempenho geral.
+</p>
+</section>
+
+<footer>
+<p>Projeto profissional de Comunicação Interna</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll('.section');
+
+window.addEventListener('scroll', () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        const trigger = window.innerHeight * 0.85;
+
+        if (top < trigger) {
+            sec.classList.add('show');
+        }
+    });
+});
+</script>
+
+</body>
+</html>
